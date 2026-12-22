@@ -1,0 +1,1 @@
+const KEY='harpoon-planimeter-best';export function getBest(){try{return Number(localStorage.getItem(KEY)||0);}catch{return 0;}}export function saveBest(score){try{if(score>getBest())localStorage.setItem(KEY,String(score));}catch{}}
