@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101d2b">
+  <title>G1642 — Harpoon Planimeter</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar"><div><p class="eyebrow">CLOUD DOCKS / FIELD INSTRUMENT 04</p><h1>Harpoon <span>Planimeter</span></h1></div><div class="top-tag">ARCADE SIMULATION <b>·</b> 2D</div></header>
+    <section class="game-wrap">
+      <canvas id="game" width="960" height="600" aria-label="Harpoon Planimeter game board"></canvas>
+      <div class="overlay" id="overlay"><div class="panel"><p class="eyebrow" id="panel-kicker">TETHER SYSTEM READY</p><h2 id="panel-title">Trace the sky.</h2><p id="panel-copy">Pair opposite-polarity anchors, then trace a closed boundary whose area matches the dock's target.</p><button id="start">Launch level 1</button></div></div>
+    </section>
+    <footer><span>MOVE / TRACE: click grid corners or arrows + SPACE</span><span>PAIR: click two opposite anchors</span><span>ENTER: seal · R: restart · ESC: cancel trace</span></footer>
+  </main>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
