@@ -1,0 +1,5 @@
+export class HUD{
+ constructor(game){this.game=game;}
+ draw(c){const g=this.game;c.save();c.fillStyle='#0b1b28dd';c.fillRect(0,0,960,42);c.font='12px DM Mono';c.fillStyle='#8ba2a6';c.fillText('TERRITORY',42,26);c.fillStyle='#f4c66a';c.fillText(`TARGET AREA  ${g.level.targetArea} CELLS`,180,26);c.fillStyle='#61d8cf';c.fillText(`BRIDGES  ${g.pairs.length}/${g.level.requiredPairs}`,470,26);c.fillStyle='#e8f1ec';c.fillText(`TIME  ${Math.ceil(g.time)}s`,690,26);c.fillText(`SCORE  ${g.score}`,830,26);
+ c.fillStyle='#8ba2a6';c.font='11px DM Mono';c.fillText(g.message||'Click grid joints in sequence · close the loop at its starting joint · ENTER to measure',42,565);c.fillStyle='#203d49';c.fillRect(42,578,876,5);c.fillStyle='#f4c66a';c.fillRect(42,578,876*Math.max(0,g.tension/g.level.tensionLimit),5);c.restore();}
+}
