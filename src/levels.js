@@ -1,0 +1,4 @@
+export const LEVELS=[
+ {name:'Calm Cloud Docks',subtitle:'GUIDED SURVEY',targetArea:12,time:105,requiredPairs:1,grid:{cols:10,rows:7},anchors:[{x:1,y:1,polarity:1},{x:4,y:1,polarity:-1},{x:7,y:4,polarity:1},{x:7,y:6,polarity:-1}],lanes:[{x:1,y:1,w:4,h:3}],tensionLimit:13,wind:0.18},
+ {name:'Split-Lane Array',subtitle:'DUAL TARGET / HIGH WIND',targetArea:18,time:82,requiredPairs:2,grid:{cols:10,rows:7},anchors:[{x:1,y:1,polarity:1},{x:4,y:1,polarity:-1},{x:6,y:4,polarity:1},{x:9,y:4,polarity:-1},{x:1,y:6,polarity:1},{x:4,y:6,polarity:-1}],lanes:[{x:1,y:1,w:4,h:3},{x:6,y:3,w:3,h:3}],tensionLimit:11,wind:0.52}
+];
